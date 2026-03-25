@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class HelloController {
 
-    @GetMapping(value = "/hello", produces = MediaType.TEXT_PLAIN_VALUE)
+    @GetMapping(value = {"/hello", "/hello/"}, produces = MediaType.TEXT_PLAIN_VALUE)
     public String hello() {
         return "Hello World";
     }

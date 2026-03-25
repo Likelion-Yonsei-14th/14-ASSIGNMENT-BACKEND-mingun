@@ -22,5 +22,12 @@ class HelloControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(content().string("Hello World"));
     }
+
+    @Test
+    void hello_with_trailing_slash_returns_hello_world() throws Exception {
+        mockMvc.perform(get("/hello/"))
+                .andExpect(status().isOk())
+                .andExpect(content().string("Hello World"));
+    }
 }
 
